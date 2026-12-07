@@ -1613,6 +1613,10 @@
       function renderUpdatesView() {
         const updates = [
           {
+            title: "Телепортация через Xaero's World Map",
+            text: "Теперь можно телепортироваться по карте Xaero's World Map с помощью серверной команды. В настройках карты откройте Map Teleport Command и укажите: /tp {x} {y} {z}. Сохраните настройки — после этого телепортируйтесь правым кликом по нужной точке. Настройку должен выполнить каждый игрок у себя."
+          },
+          {
             title: "Удалён Improved Mobs",
             text: "Improved Mobs убран из сборки по итогам отзывов игроков: усиление характеристик противников делало выживание чрезмерно сложным. Hostile Tactics остаётся в сборке и продолжает отвечать за тактическое поведение мобов. После удаления Improved Mobs и добавления Allay Folks общее количество файлов остаётся 162."
           },
@@ -1906,6 +1910,12 @@
           '">📝 Обновления</button>' +
           "</div>" +
           "</header>" +
+          '<section class="neon-card-orange rounded-2xl p-4 sm:p-5 space-y-2">' +
+          '<h2 class="font-bold text-base sm:text-lg text-orange-300">🗺️ Телепортация через Xaero\'s World Map</h2>' +
+          '<p class="text-xs sm:text-sm text-slate-200 leading-relaxed">Чтобы телепортироваться по карте, откройте настройки Xaero\'s World Map и найдите <strong class="text-orange-200">Map Teleport Command</strong>. Укажите команду:</p>' +
+          '<code class="block rounded-lg bg-[#0c0517] border border-orange-400/30 px-3 py-2 text-sm text-orange-200">/tp {x} {y} {z}</code>' +
+          '<p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Сохраните настройки и нажимайте правой кнопкой мыши по нужной точке на карте. Важно: настройка клиентская, каждый игрок прописывает её у себя.</p>' +
+          "</section>" +
           bodyContent;
 
         bindEvents();
